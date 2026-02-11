@@ -1,0 +1,15 @@
+# FastAPI e servidor
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# DocStrange - Processamento LOCAL multi-formato
+docstrange>=0.2.0
+
+# PyMuPDF para marcadores de página
+PyMuPDF==1.23.8
+
+# Pydantic (já incluído no FastAPI mas explicitado)
+pydantic==2.5.3
+
+# PyTorch e Docling serão instalados via Dockerfile com CUDA
